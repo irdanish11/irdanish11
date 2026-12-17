@@ -1,60 +1,81 @@
-![](./src/header_.png)
+# Hi, I'm Irfan Danish
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&center=true&vCenter=true&width=600&lines=Hi+there+👋,+I+am+Irfan+Danish;+Welcome+to+My+Profile!;Over+5+years+of+programming+experience;I+am+a+ML+and+DevOps+Engineer!;Always+learning+new+things...;Intrested+in+ML,+DevOps,+and+Cloud+Computing+...;)](https://git.io/typing-svg)
+*I keep GPUs busy, agents honest and cloud bills small.*
 
+**ML & AI platform engineer.** I take ML and LLM systems from prototype to production and own them: serving, platforms, pipelines, cloud, cost and reliability. 7+ years across AWS and Azure, covering computer vision, NLP and agentic AI.
 
-Property | Data
---- | --- 
-**Languages**  | ![Python Badge](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=Python&logoColor=white) ![JS Badge](https://img.shields.io/badge/-JavaScript-3776AB?style=flat&logo=JavaScript&logoColor=white) ![Go Badge](https://img.shields.io/badge/-Go-3776AB?style=flat&logo=Go&logoColor=white) ![C++ Badge](https://img.shields.io/badge/-C++-3776AB?style=flat&logo=CPlusPlus&logoColor=white) <a target="_blank" rel="noopener noreferrer" href="https://camo.githubusercontent.com/dbf04b1d9ded8b171b6191dea57451689d73885103bac994560771cc6029d70c/68747470733a2f2f696d672e736869656c64732e696f2f7374617469632f76313f6c6162656c3d253746266d6573736167653d4241534826636f6c6f723d626c7565266c6f676f3d676e752d62617368266c6f676f436f6c6f723d7768697465"><img src="https://camo.githubusercontent.com/dbf04b1d9ded8b171b6191dea57451689d73885103bac994560771cc6029d70c/68747470733a2f2f696d672e736869656c64732e696f2f7374617469632f76313f6c6162656c3d253746266d6573736167653d4241534826636f6c6f723d626c7565266c6f676f3d676e752d62617368266c6f676f436f6c6f723d7768697465" alt="AWS" style="max-width: 100%;"></a>
-**IDE** | ![Pycharm Badge](https://img.shields.io/badge/-Pycharm-3776AB?style=flat&logo=Pycharm&logoColor=white) ![VSCode Badge](https://img.shields.io/badge/-VSCode-3776AB?style=flat&logo=VisualStudioCode&logoColor=white) ![WebStorm Badge](https://img.shields.io/badge/-Webstorm-3776AB?style=flat&logo=Webstorm&logoColor=white) ![CLion Badge](https://img.shields.io/badge/-CLion-3776AB?style=flat&logo=Clion&logoColor=white) ![Anaconda Badge](https://img.shields.io/badge/-Anaconda-3776AB?style=flat&logo=Anaconda&logoColor=white)
-**Domain Knownledge**  | [![Machine Learning Badge](https://img.shields.io/badge/-Machine%20Learning-01D277?style=flat&logoColor=white)](https://github.com/irdanish11/irdanish11) [![Cloud Computing Badge](https://img.shields.io/badge/-Cloud%20Computing-FAB040?style=flat&logoColor=white)](https://github.com/search?q=user%3Airdanish11&type=Repositories) [![DevOps Badge](https://img.shields.io/badge/-DevOps%20-4C8CBF?style=flat&logoColor=white)](https://github.com/search?q=user%3Airdanish11&type=Repositories) [![Big Data Badge](https://img.shields.io/badge/-Big%20Data-FF6600?style=flat&logoColor=white)](https://github.com/search?q=user%3Airdanish11&type=Repositories) 
-**CI / CD** | [![Github Badge](https://img.shields.io/static/v1?style=for-the-badge&message=GitHub&color=171515&logo=GitHub&logoColor=FFFFFF&label=)](https://github.com/irdanish11/irdanish11) [![Github Actions Badge](https://img.shields.io/static/v1?style=for-the-badge&message=Git&color=D24939&logo=Git&logoColor=3E2C00&label=)](https://github.com/irdanish11/irdanish11) ![Jenkins](https://img.shields.io/static/v1?style=for-the-badge&message=Jenkins&color=FFFFFF&logo=Jenkins&logoColor=D33834&label=)
-**Databases**  | ![Postgresql Badge](https://img.shields.io/badge/-PostgreSQL-3776AB?style=flat&logo=Postgresql&logoColor=white) ![MySQL Badge](https://img.shields.io/badge/-MySQL-3776AB?style=flat&logo=MySQL&logoColor=white) ![MongoDB Badge](https://img.shields.io/badge/-MongoDB-3776AB?style=flat&logo=MongoDB&logoColor=white) ![Redis Badge](https://img.shields.io/badge/-Redis-3776AB?style=flat&logo=Redis&logoColor=white)
-**OS**  | ![Ubuntu Badge](https://img.shields.io/badge/-Ubuntu-3776AB?style=flat&logo=Ubuntu&logoColor=white) <a target="_blank" rel="noopener noreferrer" href="https://camo.githubusercontent.com/819cadcc47dabf848020012047d45aeba0b96b78bd6bde0bef8958ca56f2105f/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f417263685f4c696e75782d3137393344313f6c6f676f3d617263682d6c696e7578266c6f676f436f6c6f723d7768697465"><img src="https://camo.githubusercontent.com/819cadcc47dabf848020012047d45aeba0b96b78bd6bde0bef8958ca56f2105f/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f417263685f4c696e75782d3137393344313f6c6f676f3d617263682d6c696e7578266c6f676f436f6c6f723d7768697465" alt="Arch" style="max-width: 100%;"></a> ![Linux Badge](https://img.shields.io/badge/-Linux-3776AB?style=flat&logo=Linux&logoColor=white)
-**Cloud & DevOps**  | ![Docker](https://img.shields.io/badge/Docker-F9AB00?style=for-the-badge&logo=docker&color=525252) <a target="_blank" rel="noopener noreferrer" href="https://camo.githubusercontent.com/a043eb2dbd182fc05a2ac24020c2e8900d41f2aa5dce7920c2942a8362146d13/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f2d6177732d3333333f7374796c653d666f722d7468652d6261646765266c6f676f3d616d617a6f6e2d617773"><img src="https://camo.githubusercontent.com/a043eb2dbd182fc05a2ac24020c2e8900d41f2aa5dce7920c2942a8362146d13/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f2d6177732d3333333f7374796c653d666f722d7468652d6261646765266c6f676f3d616d617a6f6e2d617773" alt="AWS" style="max-width: 100%;"></a> ![Terraform](https://img.shields.io/static/v1?style=for-the-badge&message=Terraform&color=7B42BC&logo=Terraform&logoColor=FFFFFF&label=) ![Kubernetes](https://img.shields.io/static/v1?style=for-the-badge&message=Kubernetes&color=326CE5&logo=Kubernetes&logoColor=FFFFFF&label=) ![Ansible](https://img.shields.io/static/v1?style=for-the-badge&message=Ansible&color=EE0000&logo=Ansible&logoColor=FFFFFF&label=) ![Vagrant](https://img.shields.io/static/v1?style=for-the-badge&message=Vagrant&color=1868F2&logo=Vagrant&logoColor=FFFFFF&label=)
-**Machine Learning / Deep Learning frameworks**  | ![TensorFlow](http://img.shields.io/badge/-TensorFlow-eee?style=flat-square&logo=tensorflow&logoColor=FF6F00) ![PyTorch](http://img.shields.io/badge/-PyTorch-eee?style=flat-square&logo=pytorch&logoColor=EE4C2C) ![Scikit-learn](http://img.shields.io/badge/-Scikit--Learn-eee?style=flat-square&logo=scikit-learn&logoColor=e26d00)  ![ONNX-learn](http://img.shields.io/badge/-ONNX-eee?style=flat-square&logo=onnx&logoColor=e26d00) ![OpenCV-learn](http://img.shields.io/badge/-OpenCV-eee?style=flat-square&logo=opencv&logoColor=e26d00)
-**Big Data**  | ![Apache Hadoop](https://img.shields.io/static/v1?style=for-the-badge&message=Apache+Hadoop&color=222222&logo=Apache+Hadoop&logoColor=66CCFF&label=) ![Apache Kafka](https://img.shields.io/static/v1?style=for-the-badge&message=Apache+Kafka&color=231F20&logo=Apache+Kafka&logoColor=FFFFFF&label=) ![ApacheSpak-learn](https://img.shields.io/static/v1?style=for-the-badge&message=Apache+Spark&color=231F20&logo=Apache+Spark&logoColor=e26d00&label=) 
+Islamabad, Pakistan · working remotely with teams in the UK, Australia, the UAE and the US since 2019
 
-<!--   GitHub stats graph -->
-### 📈 GitHub Activity Graph:
-![Irfan's GitHub activity graph](https://activity-graph.herokuapp.com/graph?username=irdanish11&hide_border=true&theme=redical)
+[Portfolio](https://irfandanish.com) · [LinkedIn](https://www.linkedin.com/in/irdanish) · [Email](mailto:irdanish11@gmail.com)
 
- Github Stats | Language Stats
---- | --- 
-![Irfan's github stats](https://github-readme-stats.vercel.app/api?username=irdanish11&show_icons=true&theme=radical&include_all_commits=true) | ![Irfan's github stats](https://github-readme-stats.vercel.app/api/top-langs/?username=irdanish11&theme=radical&layout=compact&langs_count=10)
+## What I do
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=irdanish11"></img>
+Since late 2022 I've worked as an independent consultant for international clients, and the work has climbed one layer of the stack at a time: first the delivery underneath everything, then the platforms that train and serve models, and most recently the agents built on top.
 
+**It started with delivery.** For a company building responsible AI, I built a change-aware build engine that spread because it made shipping easier: 14 repos across 6 product lines adopted it, 19 engineers onboarded their services with config alone, and a one-component change rebuilds 1 of 12 images instead of all of them. Underneath it went a versioned Terraform library (20 modules, 32 tags) with account vending for 10 projects and 21 environments. Then I took the keys away: 10 repos now deploy to 7 account-environments through GitHub OIDC with no stored AWS keys, people sign in through SSO, and the self-hosted CI runners work 50 hours a week instead of 168.
 
-**📫 How to Reach me:**
-<p align="left">
-<a href="https://stackoverflow.com/users/6350067/irfan-danish" target="blank"><img align="center" src="https://raw.githubusercontent.com/irdanish11/irdanish11/master/assets/stackoverflow.png" alt="irdanish11" height="30" width="30" /></a>
-<a href="https://www.linkedin.com/in/irdanish/" target="blank"><img align="center" src="https://raw.githubusercontent.com/irdanish11/irdanish11/master/assets/linkedin.svg" alt="irdanish11" height="30" width="30" /></a>
-<a href="mailto:irdanish.dev@gmail.com" target="blank"><img align="center" src="https://raw.githubusercontent.com/irdanish11/irdanish11/master/assets/gmail.svg" alt="Gmail" height="30" width="30" /></a>
-</p>
+**On that ground I built the platform for the models.** A high-stakes model there had to be trained, promoted and watched, not just deployed. The SageMaker platform I led promotes 12 container images across 4 AWS accounts with one-step rollback, and monitors data quality, model quality, SHAP drift and bias on protected attributes, with explainability compute cut from a fixed 8 instances to 1 per 20k samples. For another client I brought the same discipline to GPU computer vision: 10+ models moved from Flask to async FastAPI across 8 repos, 7 endpoints orchestrated in one dependency graph that returns partial results instead of failing, and releases I owned across four product lines, shipped from Azure DevOps to AKS with Helm.
 
+**Then the models started calling tools.** On that same client's platform I'm the lead architect and lead backend engineer of a multi-tenant product where businesses build their own chat and voice agents on LangGraph and MCP, and the model turned out to be the easy part. Making it fast meant removing 318 blocking calls (event-loop lag 1,975 ms → 2 ms and ~7× read throughput in load tests) and cutting MCP tool loading from 1.77 s to 3 ms a turn. Making it correct meant finding a multi-agent bug that under-billed turns by 41×, a race that dropped token counts, and three cross-tenant authorization bypasses. Making it safe to ship meant a load-test harness as the release gate, token and cost metering, and a move to our own LangGraph runtime in under two months.
 
+Case studies: [agent platform](https://irfandanish.com/work/agent-platform-performance/) · [SageMaker MLOps](https://irfandanish.com/work/responsible-ai-mlops-sagemaker/) · [GPU CV serving](https://irfandanish.com/work/cv-damage-analysis-modernisation/) · [build engine and keyless OIDC](https://irfandanish.com/work/change-aware-cicd-keyless-oidc/)
 
-![Profile views](https://gpvc.arturio.dev/irdanish11)
+## How I got here
 
-<p align="left">
-<img src="https://visitor-badge.laobi.icu/badge?page_id=irdanish11.irdanish11" alt="visitors"/>
-</p>
+I was the **sole ML engineer at Urbanise** (2019–2022), a facilities-management SaaS, where I took five NLP products to production on SageMaker with weekly automated retraining ([case study](https://irfandanish.com/work/multi-tenant-nlp-weekly-retraining/)). Before and alongside that I founded **QARD**, a small Upwork AI agency: 55 contracts and a team of up to seven. I studied electronics at COMSATS, built an Urdu assistant as my final-year project ([batooni-seq2seq](https://github.com/irdanish11/batooni-seq2seq)), and did an MS in Data Science at FAST-NUCES ([stsgg](https://github.com/irdanish11/stsgg)).
 
----
-  *Developer Story*
----
-I am 25 years of age and I am living in Islamabad since 2015 and this is where I completed my higher studies. I did my Bachelors in Electronics from COMSATS Islamabad. I have always been passionate about Computer Science and Programming and during this program I realized how passionate I was towards AI as well. I started working on Machine Learning projects on Upwork. And during my sixth semester I considered working on AI for my Final Year Project (FYP), because I had some prior knowledge of it through self-learning. I selected the project [AI Based Urdu Language NLP Chatbot](https://github.com/irdanish11/Seq2Seq-UrduChatBot), which had the ability to understand the context and provide meaningful answers.
+**How I work:** measure before changing anything, own systems end to end, make the safe path the easy one, and be candid about what went wrong.
 
-I started my career by offering my machine learning services on upwork. I worked on many projects of different complexities. One of my clients from Upwork, Urbanise a facilities and strata management company located in Melbourne, Australia offered me a full-time remote job as a Machine Learning Engineer. And during this tenure of 3 years I worked on many different aspects of Machine Learning, MLOps, Big Data & AWS.
+## Repositories at a glance
 
-In September 2020, amidst my remote job, I also started my Masters in Data Science from FAST-NUCES Islambdad. Currently I am working on my thesis in the field of Gemoetric Deep Learning & Graph Machine Learning. To sum it all up I am basically a ML Engineer, who has more than 4 years of experience in ML, MLOps, Big Data, & AWS. 
+| Repo | What it is |
+|---|---|
+| [djscc-for-wireless-image-transmission](https://github.com/irdanish11/djscc-for-wireless-image-transmission) | Reproduction of deep joint source-channel coding for wireless image transmission (TensorFlow/Keras) |
+| [sagemaker-neo-serverless-inference](https://github.com/irdanish11/sagemaker-neo-serverless-inference) | PyTorch model compiled with SageMaker Neo, served behind API Gateway and a hardened Lambda, with teardown and cost notes |
+| [lstm-sentence-autocomplete](https://github.com/irdanish11/lstm-sentence-autocomplete) | Word-level LSTM that suggests ranked sentence completions, exported as a frozen TensorFlow graph for production |
+| [batooni-seq2seq](https://github.com/irdanish11/batooni-seq2seq) | Urdu-language assistant (2019): intent routing to live APIs, a seq2seq fallback with attention, a REST API on AWS |
+| [AnomalyEventDetection](https://github.com/irdanish11/AnomalyEventDetection) | Unsupervised ConvLSTM autoencoder for anomalous events in crowd video, with a demo |
+| [stsgg](https://github.com/irdanish11/stsgg) | MS thesis: video scene graphs with a skeleton (ST-GCN) stream in a spatio-temporal transformer; the thesis reports up to +6.2 Recall@20 over STTran on Action Genome |
+| [graph-recommend](https://github.com/irdanish11/graph-recommend) | GraphSAGE link-prediction recommender with a 1–9 layer depth ablation (DGL, PyTorch) |
+| [hadoop-spark-kafka-pipelines](https://github.com/irdanish11/hadoop-spark-kafka-pipelines) | Hadoop Streaming → MongoDB, scraping → 3NF PostgreSQL → PySpark, and Kafka Connect streaming → live dashboard |
 
+## Tools I use in production
 
----
-  *If you liked my profile, you can Star ⭐ the repo and if you want to use this template you can Fork it and can use.*
----
-Would you like to meet me?
+**Languages**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat&logo=postgresql&logoColor=white)
 
-If you want to contribute to any of my repositories, feel free to submit PRs, issues and email me. Pick a slot if you'd like to meet me and chat about proposals and ideas - but make sure to describe the agenda
-  
+**AI / ML**
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![MCP](https://img.shields.io/badge/Model_Context_Protocol-000000?style=flat)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
+![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=flat&logo=anthropic&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
+
+**Backend & data**
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+![Azure Cosmos DB](https://img.shields.io/badge/Azure_Cosmos_DB-0078D4?style=flat)
+
+**Cloud & platform**
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
+![SageMaker](https://img.shields.io/badge/Amazon_SageMaker-232F3E?style=flat)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat&logo=helm&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat)
+
+## Writing
+
+Case studies and technical posts on [irfandanish.com](https://irfandanish.com/writing/), including [beam search inside a TensorFlow graph](https://irfandanish.com/writing/beam-search-inside-tensorflow-graph/) and a Terraform-on-AWS series. Older posts are on [Medium](https://irdanish.medium.com/).
